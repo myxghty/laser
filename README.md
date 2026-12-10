@@ -2,6 +2,12 @@
 
 A physical dice you roll by shaking it. An ESP32 reads an MPU6500 motion sensor, notices when you shake it, waits for it to "land", then rolls a random number and draws the dice in the Serial Monitor. Type a number to switch from a normal d6 to a d20, d100 or anything up to d1000.
 
+## Live demo
+
+https://github.com/user-attachments/assets/c504aa21-7594-49d5-8297-f58ea5ebe375
+
+
+
 
 ## Features
 
